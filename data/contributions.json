@@ -1,48 +1,13 @@
 {
   "username": "Kavish-Paraswar",
-  "generated_at": "2026-11-28T10:24:46.446504+00:00",
+  "generated_at": "2026-11-29T10:21:04.744282+00:00",
   "fetch_succeeded": true,
   "error": null,
-  "total": 1393,
-  "current_streak": 122,
-  "longest_streak": 122,
+  "total": 1383,
+  "current_streak": 123,
+  "longest_streak": 123,
   "max_count": 46,
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 17,
-      "level": 3
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1860,6 +1825,11 @@
     },
     {
       "date": "2026-11-28",
+      "count": 7,
+      "level": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 3,
       "level": 1
     }
